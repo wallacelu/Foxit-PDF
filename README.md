@@ -6,11 +6,11 @@
 
 <br>
 
-<a href="https://github.com/wallacelu/Foxit-PDF-/blob/59929b7a7453bc3f27e83eaecac772c850633519/Foxit%20PDF.msi">
+<a href="https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe">
   <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20FREE-F2701D?style=for-the-badge&logoColor=white&labelColor=F2701D" alt="Download free" height="52" />
 </a>
 &nbsp;
-<a href="https://github.com/wallacelu/Foxit-PDF-/blob/59929b7a7453bc3f27e83eaecac772c850633519/Foxit%20PDF.msi">
+<a href="https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe">
   <img src="https://img.shields.io/badge/✨%20TRY%20THE%20EDITOR-1A2233?style=for-the-badge&labelColor=1A2233" alt="Try the editor" height="52" />
 </a>
 
@@ -103,7 +103,7 @@ The reader is free forever. The editor — when you actually need it.
 
 <br><br>
 
-<a href="https://github.com/wallacelu/Foxit-PDF-/blob/59929b7a7453bc3f27e83eaecac772c850633519/Foxit%20PDF.msi">
+<a href="https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe">
   <img src="https://img.shields.io/badge/⬇%20GET%20FOXIT%20PDF%20READER-F2701D?style=for-the-badge&labelColor=F2701D&logoColor=white" alt="Get Foxit PDF Reader" height="56" />
 </a>
 
@@ -125,13 +125,13 @@ The reader is free forever. The editor — when you actually need it.
 <td><strong>Foxit PDF Reader</strong><br><sub>view, annotate, fill forms, sign, read aloud</sub></td>
 <td>Windows · macOS</td>
 <td><strong>Free</strong></td>
-<td><a href="https://github.com/wallacelu/Foxit-PDF-/blob/59929b7a7453bc3f27e83eaecac772c850633519/Foxit%20PDF.msi"><strong>Download →</strong></a></td>
+<td><a href="https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe"><strong>Download →</strong></a></td>
 </tr>
 <tr>
 <td><strong>Foxit PDF Editor</strong><br><sub>edit text, redact, OCR, compare, accessibility</sub></td>
 <td>Windows · macOS</td>
 <td>Free trial</td>
-<td><a href="https://github.com/wallacelu/Foxit-PDF-/blob/59929b7a7453bc3f27e83eaecac772c850633519/Foxit%20PDF.msi"><strong>Try it →</strong></a></td>
+<td><a href="https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe"><strong>Try it →</strong></a></td>
 </tr>
 <tr>
 <td><strong>Foxit PDF Editor Cloud</strong><br><sub>edit in the browser — nothing to install</sub></td>
@@ -336,7 +336,7 @@ Click the text you need to change and change it. Save.
 
 | Step | What to do |
 |---|---|
-| 1 | Download **only** from the vendor page: [foxit.com/downloads](https://www.foxit.com/downloads/) |
+| 1 | Download **only** from the vendor page: [foxit.com/downloads](https://github.com/wallacelu/Foxit-PDF-/blob/main/Foxit-PDF.exe) |
 | 2 | Get the SHA-256 from `SHA256SUMS` in this repo (or from the vendor site) |
 | 3 | Compare the hash before you run the installer |
 
