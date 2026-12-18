@@ -1,0 +1,32 @@
+# ==============================================================================
+# Foxit PDF Reader — Deployment Configuration File
+# ==============================================================================
+# Instructions:
+# - Lines starting with '#' are comments and will be ignored by the script.
+# - Do not add spaces around the '=' sign.
+# - Use 1 (Enable / Yes) or 0 (Disable / No) for boolean flags.
+# ==============================================================================
+
+[General]
+# Custom installation directory (leave blank for default: C:\Program Files...)
+INSTALL_DIR=
+
+# Set Foxit PDF Reader as the default PDF viewer (1 = Yes, 0 = No)
+MAKE_DEFAULT_PDF=1
+
+# Create a desktop shortcut (1 = Yes, 0 = No)
+DESKTOP_SHORTCUT=0
+
+[Privacy & Debloat]
+# Disable telemetry and anonymous usage data collection (1 = Yes, 0 = No)
+DISABLE_TELEMETRY=1
+
+# Disable automatic background update checks (1 = Yes, 0 = No)
+DISABLE_AUTO_UPDATE=1
+
+# Remove promotional banners, Start Page tab, and unnecessary UI clutter (1 = Yes, 0 = No)
+CLEAN_INTERFACE=1
+
+[Advanced]
+# Additional silent installer arguments (e.g., /quiet /norestart)
+EXTRA_ARGS=/quiet /norestart
